@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Celebration 🎉</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Start Screen -->
+        <div id="startScreen">
+            <h1>🎉 Birthday Celebration 🎉</h1>
+            <input type="text" id="nameInput" placeholder="Enter Name">
+            <button onclick="start()">Start</button>
+        </div>
+
+        <!-- Main Content -->
+        <div id="mainContent" class="hidden">
+            <h1 id="title"></h1>
+            <p id="message"></p>
+
+            <div class="cake" onclick="cutCake()">
+                <div class="top"></div>
+                <div class="bottom"></div>
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+            </div>
+
+            <button class="celebrateBtn" onclick="cutCake()">Cut Cake 🎂</button>
+
+        </div>
+
+    </div>
+    <div class="gift-box" onclick="openGift()">
+        🎁
+    </div>
+
+    <p id="giftMessage" class="hidden">
+        🎉 Surprise! Wishing you an amazing year ahead! 🎉
+    </p>
+
+    <canvas id="confetti"></canvas>
+    <script src="https://cdn.jsdelivr.net/npm/fireworks-js@2.10.7/dist/fireworks.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/fireworks-js@2.10.7/dist/fireworks.js"></script>
+
+    <script src="script.js"></script>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/fireworks-js@2.10.7/dist/fireworks.js"></script>
+
+
+</html><audio id="music" loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mp3">
+</audio>

@@ -1,0 +1,193 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #2b5876, #4e4376);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    width: 90%;
+    max-width: 700px;
+}
+
+.hidden {
+    display: none;
+}
+
+input {
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    width: 250px;
+}
+
+button {
+    padding: 12px 25px;
+    border-radius: 25px;
+    border: none;
+    background: #ff9800;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #e68900;
+}
+
+/* Cake */
+.cake {
+    position: relative;
+    width: 200px;
+    height: 150px;
+    margin: 30px auto;
+}
+
+.bottom {
+    width: 200px;
+    height: 80px;
+    background: #ff6f61;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 0;
+}
+
+.top {
+    width: 200px;
+    height: 60px;
+    background: #ff8a80;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 80px;
+}
+
+.candle {
+    width: 10px;
+    height: 40px;
+    background: white;
+    position: absolute;
+    bottom: 140px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.flame {
+    width: 12px;
+    height: 20px;
+    background: orange;
+    border-radius: 50%;
+    position: absolute;
+    top: -20px;
+    left: -1px;
+    animation: flicker 0.3s infinite alternate;
+}
+
+@keyframes flicker {
+    from {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    to {
+        transform: scale(1.2);
+        opacity: 0.8;
+    }
+}
+
+.celebrateBtn {
+    margin-top: 20px;
+}
+
+/* Fade animation */
+#mainContent {
+    animation: fadeIn 2s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Fix Confetti Canvas */
+#confetti {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Keep content above canvas */
+.container {
+    position: relative;
+    z-index: 1;
+}
+
+.cake.cut {
+    animation: cakeMove 1s forwards;
+}
+
+@keyframes cakeMove {
+    0% {
+        transform: scale(1);
+    }
+
+    100% {
+        transform: scale(1.1) rotate(5deg);
+    }
+}
+
+.gift-box {
+    font-size: 60px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: transform 0.5s ease;
+}
+
+.gift-box.open {
+    transform: rotate(360deg) scale(1.3);
+}
+
+#giftMessage {
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px;
+        height: auto;
+    }
+
+    .cake {
+        width: 150px;
+        height: 120px;
+    }
+
+    .bottom,
+    .top {
+        width: 150px;
+    }
+
+    input {
+        width: 200px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}
